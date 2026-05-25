@@ -2,7 +2,7 @@
 
 ## Endpoint
 
-POST http://localhost/login
+POST https://postman-echo.com/post
 
 ---
 
