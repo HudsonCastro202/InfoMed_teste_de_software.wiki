@@ -13,3 +13,6 @@
 | Total | Aprovados | Reprovados |
 |---|---|---|
 | 3 | 3 | 0 |
+
+Endpoint testado:
+POST https://postman-echo.com/post
